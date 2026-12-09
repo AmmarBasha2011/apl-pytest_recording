@@ -1,20 +1,20 @@
 {
-  "name": "pytest_recording",
-  "package": "pytest-recording",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_recording — مكتبة pytest_recording للغة APL للغة APL",
-  "description": "مكتبة pytest_recording للغة APL. كلمات عربية للغة APL تلف حزمة pytest_recording.",
-  "entry": "pytest_recording_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-recording"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_recording"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_recording"
+ "name": "pytest_recording",
+ "package": "pytest-recording",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_recording للغة APL",
+ "description": "مكتبة pytest_recording للغة APL. كلمات عربية للغة APL تلف حزمة pytest_recording.",
+ "entry": "pytest_recording_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-recording"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_recording"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_recording"
 }
